@@ -1,5 +1,8 @@
 # 3dskins proof of concept
 
+## <u>***THIS REPOSITORY IS ENTIRELY AI-GENERATED. USE WITH CAUTION. IT IS INTENDED TO BE A PROOF OF CONCEPT ONLY***</u>
+
+
 Minecraft Java 26.3 core shaders driven by metadata in a 64x64 player skin. The combined entity shader preserves VESE's skin encoding and adds hollow faces, per-pixel chisels and extrusions, and independent artwork sources for the two skin layers. The original `WarpedStem.png` is retained; test variants belong in `test-skins/`.
 
 To author skins visually, double-click **Start Skin Editor.cmd**. The local desktop editor has a rotatable player preview, independent Base/Outer hollow settings for each part, artwork/opacity painting on either layer, chisel/extrude pixels, wide/slim layouts, undo/redo, projects, autosave, and PNG export that preserves invisible RGB. See [the editor guide](editor/README.md). A portable source package is in `dist/3dskins-editor.zip`.
