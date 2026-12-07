@@ -1,0 +1,1232 @@
+{
+  "source": "C:\\Users\\pc\\AppData\\Roaming\\ModrinthApp\\profiles\\Fabric 26.2\\resourcepacks\\3dskins\\WarpedStem.png",
+  "source_sha256": "4661f5e86921b87c348f0992ce6ed054e60b3661d9feee2afb3df4b56597fe86",
+  "source_rgba_sha256": "ec95a1e5d9a447068fe634cd12279ebaf0aed5def062f3c84262b6876a091145",
+  "source_vese_header": true,
+  "slim": false,
+  "face_layout": {
+    "head": {
+      "base": {
+        "top": [
+          8,
+          0,
+          16,
+          8
+        ],
+        "bottom": [
+          16,
+          0,
+          24,
+          8
+        ],
+        "right": [
+          0,
+          8,
+          8,
+          16
+        ],
+        "front": [
+          8,
+          8,
+          16,
+          16
+        ],
+        "left": [
+          16,
+          8,
+          24,
+          16
+        ],
+        "back": [
+          24,
+          8,
+          32,
+          16
+        ]
+      },
+      "outer": {
+        "top": [
+          40,
+          0,
+          48,
+          8
+        ],
+        "bottom": [
+          48,
+          0,
+          56,
+          8
+        ],
+        "right": [
+          32,
+          8,
+          40,
+          16
+        ],
+        "front": [
+          40,
+          8,
+          48,
+          16
+        ],
+        "left": [
+          48,
+          8,
+          56,
+          16
+        ],
+        "back": [
+          56,
+          8,
+          64,
+          16
+        ]
+      }
+    },
+    "body": {
+      "base": {
+        "top": [
+          20,
+          16,
+          28,
+          20
+        ],
+        "bottom": [
+          28,
+          16,
+          36,
+          20
+        ],
+        "right": [
+          16,
+          20,
+          20,
+          32
+        ],
+        "front": [
+          20,
+          20,
+          28,
+          32
+        ],
+        "left": [
+          28,
+          20,
+          32,
+          32
+        ],
+        "back": [
+          32,
+          20,
+          40,
+          32
+        ]
+      },
+      "outer": {
+        "top": [
+          20,
+          32,
+          28,
+          36
+        ],
+        "bottom": [
+          28,
+          32,
+          36,
+          36
+        ],
+        "right": [
+          16,
+          36,
+          20,
+          48
+        ],
+        "front": [
+          20,
+          36,
+          28,
+          48
+        ],
+        "left": [
+          28,
+          36,
+          32,
+          48
+        ],
+        "back": [
+          32,
+          36,
+          40,
+          48
+        ]
+      }
+    },
+    "right_arm": {
+      "base": {
+        "top": [
+          44,
+          16,
+          48,
+          20
+        ],
+        "bottom": [
+          48,
+          16,
+          52,
+          20
+        ],
+        "right": [
+          40,
+          20,
+          44,
+          32
+        ],
+        "front": [
+          44,
+          20,
+          48,
+          32
+        ],
+        "left": [
+          48,
+          20,
+          52,
+          32
+        ],
+        "back": [
+          52,
+          20,
+          56,
+          32
+        ]
+      },
+      "outer": {
+        "top": [
+          44,
+          32,
+          48,
+          36
+        ],
+        "bottom": [
+          48,
+          32,
+          52,
+          36
+        ],
+        "right": [
+          40,
+          36,
+          44,
+          48
+        ],
+        "front": [
+          44,
+          36,
+          48,
+          48
+        ],
+        "left": [
+          48,
+          36,
+          52,
+          48
+        ],
+        "back": [
+          52,
+          36,
+          56,
+          48
+        ]
+      }
+    },
+    "left_arm": {
+      "base": {
+        "top": [
+          36,
+          48,
+          40,
+          52
+        ],
+        "bottom": [
+          40,
+          48,
+          44,
+          52
+        ],
+        "right": [
+          32,
+          52,
+          36,
+          64
+        ],
+        "front": [
+          36,
+          52,
+          40,
+          64
+        ],
+        "left": [
+          40,
+          52,
+          44,
+          64
+        ],
+        "back": [
+          44,
+          52,
+          48,
+          64
+        ]
+      },
+      "outer": {
+        "top": [
+          52,
+          48,
+          56,
+          52
+        ],
+        "bottom": [
+          56,
+          48,
+          60,
+          52
+        ],
+        "right": [
+          48,
+          52,
+          52,
+          64
+        ],
+        "front": [
+          52,
+          52,
+          56,
+          64
+        ],
+        "left": [
+          56,
+          52,
+          60,
+          64
+        ],
+        "back": [
+          60,
+          52,
+          64,
+          64
+        ]
+      }
+    },
+    "right_leg": {
+      "base": {
+        "top": [
+          4,
+          16,
+          8,
+          20
+        ],
+        "bottom": [
+          8,
+          16,
+          12,
+          20
+        ],
+        "right": [
+          0,
+          20,
+          4,
+          32
+        ],
+        "front": [
+          4,
+          20,
+          8,
+          32
+        ],
+        "left": [
+          8,
+          20,
+          12,
+          32
+        ],
+        "back": [
+          12,
+          20,
+          16,
+          32
+        ]
+      },
+      "outer": {
+        "top": [
+          4,
+          32,
+          8,
+          36
+        ],
+        "bottom": [
+          8,
+          32,
+          12,
+          36
+        ],
+        "right": [
+          0,
+          36,
+          4,
+          48
+        ],
+        "front": [
+          4,
+          36,
+          8,
+          48
+        ],
+        "left": [
+          8,
+          36,
+          12,
+          48
+        ],
+        "back": [
+          12,
+          36,
+          16,
+          48
+        ]
+      }
+    },
+    "left_leg": {
+      "base": {
+        "top": [
+          20,
+          48,
+          24,
+          52
+        ],
+        "bottom": [
+          24,
+          48,
+          28,
+          52
+        ],
+        "right": [
+          16,
+          52,
+          20,
+          64
+        ],
+        "front": [
+          20,
+          52,
+          24,
+          64
+        ],
+        "left": [
+          24,
+          52,
+          28,
+          64
+        ],
+        "back": [
+          28,
+          52,
+          32,
+          64
+        ]
+      },
+      "outer": {
+        "top": [
+          4,
+          48,
+          8,
+          52
+        ],
+        "bottom": [
+          8,
+          48,
+          12,
+          52
+        ],
+        "right": [
+          0,
+          52,
+          4,
+          64
+        ],
+        "front": [
+          4,
+          52,
+          8,
+          64
+        ],
+        "left": [
+          8,
+          52,
+          12,
+          64
+        ],
+        "back": [
+          12,
+          52,
+          16,
+          64
+        ]
+      }
+    }
+  },
+  "variants": {
+    "hollow": {
+      "file": "WarpedStem-hollow.png",
+      "flags": 1,
+      "sha256": "b6da9a7c03cd4d2a7af52f944ac7f97505837211badcbb5da2dacafd2d22653a",
+      "rgba_sha256": "226607dc0b0d799309bf060803db4cace696f8dc43d6844dff3ca2d1a5b29d2a",
+      "changed_pixels": 1,
+      "descriptors": [],
+      "vese_program_1_base_pixels": []
+    },
+    "chisel": {
+      "file": "WarpedStem-chisel.png",
+      "flags": 2,
+      "sha256": "fbe2067d3d27d905d4858a8510f7fd130175f5f2fa6726536b52eb819b930cff",
+      "rgba_sha256": "36f9b16c534ea712a07aba06e54ace513e0f03f116c2125c5f69d8062c9d5d41",
+      "changed_pixels": 6,
+      "descriptors": [
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            2,
+            3
+          ],
+          "outer_pixel": [
+            42,
+            11
+          ],
+          "base_pixel": [
+            10,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            43,
+            11
+          ],
+          "base_pixel": [
+            11,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "right",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            35,
+            11
+          ],
+          "base_pixel": [
+            3,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            3,
+            5
+          ],
+          "outer_pixel": [
+            23,
+            41
+          ],
+          "base_pixel": [
+            23,
+            25
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "left_leg",
+          "face": "front",
+          "local_pixel": [
+            1,
+            5
+          ],
+          "outer_pixel": [
+            5,
+            57
+          ],
+          "base_pixel": [
+            21,
+            57
+          ],
+          "operation": "chisel",
+          "depth": 1
+        }
+      ],
+      "vese_program_1_base_pixels": []
+    },
+    "extrude": {
+      "file": "WarpedStem-extrude.png",
+      "flags": 2,
+      "sha256": "2c58e88c6ff01c4c40ef347258dd195182dd4188a365318c916e8689f32a6571",
+      "rgba_sha256": "ff7f2fd313f54495ceb396182945bf63658635e53ba0d1b2583083127274c856",
+      "changed_pixels": 6,
+      "descriptors": [
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            5,
+            3
+          ],
+          "outer_pixel": [
+            45,
+            11
+          ],
+          "base_pixel": [
+            13,
+            11
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "top",
+          "local_pixel": [
+            2,
+            2
+          ],
+          "outer_pixel": [
+            42,
+            2
+          ],
+          "base_pixel": [
+            10,
+            2
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            5,
+            5
+          ],
+          "outer_pixel": [
+            25,
+            41
+          ],
+          "base_pixel": [
+            25,
+            25
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "right_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            45,
+            40
+          ],
+          "base_pixel": [
+            45,
+            24
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "left_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            53,
+            56
+          ],
+          "base_pixel": [
+            37,
+            56
+          ],
+          "operation": "extrude",
+          "depth": 2
+        }
+      ],
+      "vese_program_1_base_pixels": []
+    },
+    "mixed": {
+      "file": "WarpedStem-mixed.png",
+      "flags": 2,
+      "sha256": "ee7905d0418137c625cfd082363561b62c594dfc90142497963240644952ee85",
+      "rgba_sha256": "14701a0580740874dce21932f0c2e0b565eea924b4762f3a908b560d13dbd916",
+      "changed_pixels": 11,
+      "descriptors": [
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            2,
+            3
+          ],
+          "outer_pixel": [
+            42,
+            11
+          ],
+          "base_pixel": [
+            10,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            43,
+            11
+          ],
+          "base_pixel": [
+            11,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "right",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            35,
+            11
+          ],
+          "base_pixel": [
+            3,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            3,
+            5
+          ],
+          "outer_pixel": [
+            23,
+            41
+          ],
+          "base_pixel": [
+            23,
+            25
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "left_leg",
+          "face": "front",
+          "local_pixel": [
+            1,
+            5
+          ],
+          "outer_pixel": [
+            5,
+            57
+          ],
+          "base_pixel": [
+            21,
+            57
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            5,
+            3
+          ],
+          "outer_pixel": [
+            45,
+            11
+          ],
+          "base_pixel": [
+            13,
+            11
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "top",
+          "local_pixel": [
+            2,
+            2
+          ],
+          "outer_pixel": [
+            42,
+            2
+          ],
+          "base_pixel": [
+            10,
+            2
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            5,
+            5
+          ],
+          "outer_pixel": [
+            25,
+            41
+          ],
+          "base_pixel": [
+            25,
+            25
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "right_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            45,
+            40
+          ],
+          "base_pixel": [
+            45,
+            24
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "left_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            53,
+            56
+          ],
+          "base_pixel": [
+            37,
+            56
+          ],
+          "operation": "extrude",
+          "depth": 2
+        }
+      ],
+      "vese_program_1_base_pixels": []
+    },
+    "checker": {
+      "file": "WarpedStem-checker.png",
+      "flags": 4,
+      "sha256": "02ee4018ca3735637d54e934f93a16f31730f02891391ff73441ec61dca86e54",
+      "rgba_sha256": "6363736f883663dc02a50c3c18df2f06d3c5f0d3080791e14171548df0714cda",
+      "changed_pixels": 1,
+      "descriptors": [],
+      "vese_program_1_base_pixels": []
+    },
+    "pulse": {
+      "file": "WarpedStem-pulse.png",
+      "flags": 8,
+      "sha256": "c5d5d2e0eb086293fcc5f73921a00a81d57fb3854cadbcf667a6d4e5c14004be",
+      "rgba_sha256": "c597e503777dc4b53338a4176275c4ec43485262e90c9385936e9bddb91b67cc",
+      "changed_pixels": 1,
+      "descriptors": [],
+      "vese_program_1_base_pixels": []
+    },
+    "vese-combined": {
+      "file": "WarpedStem-vese-combined.png",
+      "flags": 2,
+      "sha256": "bc4ba627d10f417384ead361dc7c8ee8837f1dcd4f59b6609b692aad7609ad8f",
+      "rgba_sha256": "be3d85afe03d535be794303e369803b6e4d3e46af6e46ebd29ede28d84a9d1b7",
+      "changed_pixels": 478,
+      "descriptors": [
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            2,
+            3
+          ],
+          "outer_pixel": [
+            42,
+            11
+          ],
+          "base_pixel": [
+            10,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            43,
+            11
+          ],
+          "base_pixel": [
+            11,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "right",
+          "local_pixel": [
+            3,
+            3
+          ],
+          "outer_pixel": [
+            35,
+            11
+          ],
+          "base_pixel": [
+            3,
+            11
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            3,
+            5
+          ],
+          "outer_pixel": [
+            23,
+            41
+          ],
+          "base_pixel": [
+            23,
+            25
+          ],
+          "operation": "chisel",
+          "depth": 2
+        },
+        {
+          "part": "left_leg",
+          "face": "front",
+          "local_pixel": [
+            1,
+            5
+          ],
+          "outer_pixel": [
+            5,
+            57
+          ],
+          "base_pixel": [
+            21,
+            57
+          ],
+          "operation": "chisel",
+          "depth": 1
+        },
+        {
+          "part": "head",
+          "face": "front",
+          "local_pixel": [
+            5,
+            3
+          ],
+          "outer_pixel": [
+            45,
+            11
+          ],
+          "base_pixel": [
+            13,
+            11
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "head",
+          "face": "top",
+          "local_pixel": [
+            2,
+            2
+          ],
+          "outer_pixel": [
+            42,
+            2
+          ],
+          "base_pixel": [
+            10,
+            2
+          ],
+          "operation": "extrude",
+          "depth": 2
+        },
+        {
+          "part": "body",
+          "face": "front",
+          "local_pixel": [
+            5,
+            5
+          ],
+          "outer_pixel": [
+            25,
+            41
+          ],
+          "base_pixel": [
+            25,
+            25
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "right_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            45,
+            40
+          ],
+          "base_pixel": [
+            45,
+            24
+          ],
+          "operation": "extrude",
+          "depth": 1
+        },
+        {
+          "part": "left_arm",
+          "face": "front",
+          "local_pixel": [
+            1,
+            4
+          ],
+          "outer_pixel": [
+            53,
+            56
+          ],
+          "base_pixel": [
+            37,
+            56
+          ],
+          "operation": "extrude",
+          "depth": 2
+        }
+      ],
+      "vese_program_1_base_pixels": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    }
+  },
+  "source_unchanged": true
+}

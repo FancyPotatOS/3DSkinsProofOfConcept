@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "3D Skins proof of concept - VESE 26.3 integration",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}
